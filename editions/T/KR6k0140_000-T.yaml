@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0140/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 律抄
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2794.xml
+    old_id: T85n2794
+hash: sha256:b28409a64f5ac604d32aedb3b8adc325591bec0bb9e55a5a58a03be8dca78db2
